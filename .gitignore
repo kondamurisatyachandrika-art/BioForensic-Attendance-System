@@ -1,0 +1,13 @@
+# Java build output
+out/
+*.class
+
+# Local application data (do not upload real student records)
+data/
+*.csv
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+.DS_Store
